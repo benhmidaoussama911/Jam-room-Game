@@ -1,0 +1,673 @@
+{
+  "schema": "polymolly.unity/4",
+  "name": "mic-stand_48cd0c",
+  "model": "mic-stand_48cd0c.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "Microphone Stand",
+  "category": "props",
+  "family": "Disco",
+  "kit": "disco-club-70s",
+  "kits": [
+    "disco-club-70s"
+  ],
+  "tags": [
+    "disco",
+    "microphone",
+    "mic stand",
+    "stage"
+  ],
+  "description": "A vocal microphone stand with a chrome pole, a clutch ring, a clip and a ball microphone on a cable. It comes as a tripod stand with a tilting boom arm and counterweight, or as a straight pole on a round cast base. Part of the 70s Disco Club kit.",
+  "recipeVersion": "0.1.0",
+  "params": {
+    "kind": "boom",
+    "height": 1.5,
+    "boom": 0,
+    "wear": 0.2,
+    "seed": 3,
+    "metal": "#2a2729",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 3,
+  "size_m": {
+    "x": 0.6226,
+    "y": 1.6476,
+    "z": 1.1977
+  },
+  "bounds_min": {
+    "x": -0.3113,
+    "y": 0,
+    "z": -0.3227
+  },
+  "bounds_max": {
+    "x": 0.3113,
+    "y": 1.6476,
+    "z": 0.8751
+  },
+  "pivot": "ground",
+  "tris": 1000,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "mic-stand_48cd0c_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "stand",
+      "center": {
+        "x": 0,
+        "y": 0.75,
+        "z": 0.02
+      },
+      "size": {
+        "x": 0.7,
+        "y": 1.5,
+        "z": 0.66
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [
+    {
+      "name": "mic",
+      "position": {
+        "x": 0,
+        "y": 1.6206,
+        "z": 0.8494
+      }
+    }
+  ],
+  "parts": [
+    {
+      "node": "boom_arm",
+      "part": "boom_arm",
+      "kind": "rotate",
+      "axis": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "origin": {
+        "x": 0,
+        "y": 1.5,
+        "z": 0
+      },
+      "min": -1.047198,
+      "max": 0,
+      "open": -1.047198,
+      "radius": 0,
+      "param": "boom"
+    }
+  ],
+  "clips": [
+    {
+      "name": "boom_arm_open",
+      "kind": "open",
+      "loop": false,
+      "duration": 0.8666667,
+      "tracks": [
+        {
+          "node": "boom_arm",
+          "parent": "",
+          "path": "rotation",
+          "times": [
+            0,
+            0.0333333,
+            0.0666667,
+            0.1,
+            0.1333333,
+            0.1666667,
+            0.2,
+            0.2333333,
+            0.2666667,
+            0.3,
+            0.3333333,
+            0.3666667,
+            0.4,
+            0.4333333,
+            0.4666667,
+            0.5,
+            0.5333333,
+            0.5666667,
+            0.6,
+            0.6333333,
+            0.6666667,
+            0.7,
+            0.7333333,
+            0.7666667,
+            0.8,
+            0.8333333,
+            0.8666667
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            -0.0001192,
+            0,
+            0,
+            1,
+            -0.0009533,
+            0,
+            0,
+            0.9999995,
+            -0.0032174,
+            0,
+            0,
+            0.9999948,
+            -0.0076263,
+            0,
+            0,
+            0.9999709,
+            -0.0148947,
+            0,
+            0,
+            0.9998891,
+            -0.0257362,
+            0,
+            0,
+            0.9996688,
+            -0.0408613,
+            0,
+            0,
+            0.9991648,
+            -0.0609732,
+            0,
+            0,
+            0.9981394,
+            -0.0867601,
+            0,
+            0,
+            0.9962292,
+            -0.1188805,
+            0,
+            0,
+            0.9929086,
+            -0.1579408,
+            0,
+            0,
+            0.9874486,
+            -0.2044604,
+            0,
+            0,
+            0.9788748,
+            -0.2588192,
+            0,
+            0,
+            0.9659258,
+            -0.3123698,
+            0,
+            0,
+            0.9499606,
+            -0.3569437,
+            0,
+            0,
+            0.9341259,
+            -0.393501,
+            0,
+            0,
+            0.9193242,
+            -0.4229784,
+            0,
+            0,
+            0.9061398,
+            -0.4462655,
+            0,
+            0,
+            0.8949006,
+            -0.4641957,
+            0,
+            0,
+            0.8857327,
+            -0.4775464,
+            0,
+            0,
+            0.8786065,
+            -0.4870455,
+            0,
+            0,
+            0.8733766,
+            -0.4933811,
+            0,
+            0,
+            0.8698133,
+            -0.4972113,
+            0,
+            0,
+            0.8676295,
+            -0.4991744,
+            0,
+            0,
+            0.8665015,
+            -0.499897,
+            0,
+            0,
+            0.8660849,
+            -0.5000002,
+            0,
+            0,
+            0.8660253
+          ]
+        }
+      ]
+    },
+    {
+      "name": "boom_arm_close",
+      "kind": "close",
+      "loop": false,
+      "duration": 0.8666667,
+      "tracks": [
+        {
+          "node": "boom_arm",
+          "parent": "",
+          "path": "rotation",
+          "times": [
+            0,
+            0.0333333,
+            0.0666667,
+            0.1,
+            0.1333333,
+            0.1666667,
+            0.2,
+            0.2333333,
+            0.2666667,
+            0.3,
+            0.3333333,
+            0.3666667,
+            0.4,
+            0.4333333,
+            0.4666667,
+            0.5,
+            0.5333333,
+            0.5666667,
+            0.6,
+            0.6333333,
+            0.6666667,
+            0.7,
+            0.7333333,
+            0.7666667,
+            0.8,
+            0.8333333,
+            0.8666667
+          ],
+          "values": [
+            -0.5000002,
+            0,
+            0,
+            0.8660253,
+            -0.499897,
+            0,
+            0,
+            0.8660849,
+            -0.4991744,
+            0,
+            0,
+            0.8665015,
+            -0.4972113,
+            0,
+            0,
+            0.8676295,
+            -0.4933811,
+            0,
+            0,
+            0.8698133,
+            -0.4870455,
+            0,
+            0,
+            0.8733766,
+            -0.4775464,
+            0,
+            0,
+            0.8786065,
+            -0.4641957,
+            0,
+            0,
+            0.8857327,
+            -0.4462655,
+            0,
+            0,
+            0.8949006,
+            -0.4229784,
+            0,
+            0,
+            0.9061398,
+            -0.393501,
+            0,
+            0,
+            0.9193242,
+            -0.3569437,
+            0,
+            0,
+            0.9341259,
+            -0.3123698,
+            0,
+            0,
+            0.9499606,
+            -0.2588192,
+            0,
+            0,
+            0.9659258,
+            -0.2044604,
+            0,
+            0,
+            0.9788748,
+            -0.1579408,
+            0,
+            0,
+            0.9874486,
+            -0.1188805,
+            0,
+            0,
+            0.9929086,
+            -0.0867601,
+            0,
+            0,
+            0.9962292,
+            -0.0609732,
+            0,
+            0,
+            0.9981394,
+            -0.0408613,
+            0,
+            0,
+            0.9991648,
+            -0.0257362,
+            0,
+            0,
+            0.9996688,
+            -0.0148947,
+            0,
+            0,
+            0.9998891,
+            -0.0076263,
+            0,
+            0,
+            0.9999709,
+            -0.0032174,
+            0,
+            0,
+            0.9999948,
+            -0.0009533,
+            0,
+            0,
+            0.9999995,
+            -0.0001192,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "recipe": "mic-stand",
+  "version": "0.2.1",
+  "hash": "sha256:cd19c812c9c361f7cacb9947987aaef6b018da2b035bf332eeda4a3f418cd49a",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "mic-stand",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.5.0",
+    "name": "Microphone Stand",
+    "params": {
+      "kind": "boom",
+      "height": 1.5,
+      "boom": 0,
+      "wear": 0.2,
+      "seed": 3,
+      "metal": "#2a2729",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 3,
+    "hash": "sha256:cd19c812c9c361f7cacb9947987aaef6b018da2b035bf332eeda4a3f418cd49a",
+    "tris": 1000,
+    "size_m": {
+      "x": 0.6226,
+      "y": 1.6476,
+      "z": 1.1977
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.3113,
+        "y": 0,
+        "z": -0.3227
+      },
+      "max": {
+        "x": 0.3113,
+        "y": 1.6476,
+        "z": 0.8751
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "stand",
+        "center": {
+          "x": 0,
+          "y": 0.75,
+          "z": 0.02
+        },
+        "size": {
+          "x": 0.7,
+          "y": 1.5,
+          "z": 0.66
+        }
+      }
+    ],
+    "sockets": [
+      {
+        "name": "mic",
+        "position": {
+          "x": 0,
+          "y": 1.6206,
+          "z": 0.8494
+        }
+      }
+    ],
+    "parts": [
+      "base",
+      "pole",
+      "clutch",
+      "boom_arm",
+      "cable"
+    ],
+    "moving_parts": [
+      {
+        "node": "boom_arm",
+        "part": "boom_arm",
+        "origin": [
+          0,
+          1.5,
+          0
+        ],
+        "kind": "rotate",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "range": [
+          -1.047198,
+          0
+        ],
+        "open": -1.047198,
+        "param": "boom"
+      }
+    ],
+    "part_clips": [
+      {
+        "name": "boom_arm_open",
+        "kind": "open",
+        "loop": false,
+        "duration": 0.8666667,
+        "nodes": [
+          "boom_arm"
+        ]
+      },
+      {
+        "name": "boom_arm_close",
+        "kind": "close",
+        "loop": false,
+        "duration": 0.8666667,
+        "nodes": [
+          "boom_arm"
+        ]
+      }
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 256,
+      "height": 16,
+      "emissive": null,
+      "orm": {
+        "image": "palette_orm"
+      },
+      "swatches": [
+        {
+          "name": "m1",
+          "slot": "m1",
+          "hex": "#252224",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "m2",
+          "slot": "m2",
+          "hex": "#555254",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "m0",
+          "slot": "m0",
+          "hex": "#1d1b1c",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "m3",
+          "slot": "m3",
+          "hex": "#838283",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "m4",
+          "slot": "m4",
+          "hex": "#211e20",
+          "cell": [
+            4,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "rubber",
+          "slot": "rubber",
+          "hex": "#2a2a2a",
+          "cell": [
+            5,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "c2",
+          "slot": "c2",
+          "hex": "#c6cbcf",
+          "cell": [
+            6,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "c1",
+          "slot": "c1",
+          "hex": "#b3b8bc",
+          "cell": [
+            7,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "c0",
+          "slot": "c0",
+          "hex": "#c3c8cc",
+          "cell": [
+            8,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "gr0",
+          "slot": "gr0",
+          "hex": "#6a6a70",
+          "cell": [
+            9,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}

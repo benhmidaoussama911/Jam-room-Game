@@ -1,0 +1,351 @@
+{
+  "schema": "polymolly.unity/3",
+  "name": "guitar-amp_1afe7a",
+  "model": "guitar-amp_1afe7a.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "Guitar Amp",
+  "category": "props",
+  "family": "Music",
+  "kit": "guitar-shop",
+  "kits": [
+    "guitar-shop"
+  ],
+  "tags": [
+    "music",
+    "amp",
+    "guitar"
+  ],
+  "description": "A guitar or bass amplifier, from a tiny practice amp to combos, heads, cabinets and tall stacks. Tolex box with grille, control strip and a blank logo plate; settings change kind, style and grille. Part of the Guitar Shop kit.",
+  "recipeVersion": "0.4.0",
+  "params": {
+    "kind": "combo-1x12",
+    "style": "classic",
+    "grille": "auto",
+    "tilt": false,
+    "wear": 0.1,
+    "lights": false,
+    "tolex": "#2a2829",
+    "cloth": "#8f7c5a",
+    "metal": "#2e3034",
+    "trim": "#e6d9bc",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 0,
+  "size_m": {
+    "x": 0.564,
+    "y": 0.5175,
+    "z": 0.282
+  },
+  "bounds_min": {
+    "x": -0.282,
+    "y": 0,
+    "z": -0.13
+  },
+  "bounds_max": {
+    "x": 0.282,
+    "y": 0.5175,
+    "z": 0.152
+  },
+  "pivot": "ground",
+  "tris": 454,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "guitar-amp_1afe7a_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "amp",
+      "center": {
+        "x": 0,
+        "y": 0.24,
+        "z": 0
+      },
+      "size": {
+        "x": 0.56,
+        "y": 0.48,
+        "z": 0.26
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [
+    {
+      "name": "label",
+      "position": {
+        "x": 0,
+        "y": 0.095,
+        "z": 0.142
+      }
+    },
+    {
+      "name": "top",
+      "position": {
+        "x": 0,
+        "y": 0.48,
+        "z": 0
+      }
+    },
+    {
+      "name": "platform_center",
+      "position": {
+        "x": 0,
+        "y": 0.48,
+        "z": 0
+      }
+    },
+    {
+      "name": "user_0",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.63
+      }
+    }
+  ],
+  "parts": [],
+  "recipe": "guitar-amp",
+  "version": "0.2.1",
+  "hash": "sha256:757a74e78cd56b7c2fe0b0d9b3226484177c75fd0cb23a90c8ce9ca384319251",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "guitar-amp",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.4.1",
+    "name": "Guitar Amp",
+    "params": {
+      "kind": "combo-1x12",
+      "style": "classic",
+      "grille": "auto",
+      "tilt": false,
+      "wear": 0.1,
+      "lights": false,
+      "tolex": "#2a2829",
+      "cloth": "#8f7c5a",
+      "metal": "#2e3034",
+      "trim": "#e6d9bc",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 0,
+    "hash": "sha256:757a74e78cd56b7c2fe0b0d9b3226484177c75fd0cb23a90c8ce9ca384319251",
+    "tris": 454,
+    "size_m": {
+      "x": 0.564,
+      "y": 0.5175,
+      "z": 0.282
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.282,
+        "y": 0,
+        "z": -0.13
+      },
+      "max": {
+        "x": 0.282,
+        "y": 0.5175,
+        "z": 0.152
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "amp",
+        "center": {
+          "x": 0,
+          "y": 0.24,
+          "z": 0
+        },
+        "size": {
+          "x": 0.56,
+          "y": 0.48,
+          "z": 0.26
+        }
+      }
+    ],
+    "sockets": [
+      {
+        "name": "label",
+        "position": {
+          "x": 0,
+          "y": 0.095,
+          "z": 0.142
+        }
+      },
+      {
+        "name": "top",
+        "position": {
+          "x": 0,
+          "y": 0.48,
+          "z": 0
+        }
+      },
+      {
+        "name": "platform_center",
+        "position": {
+          "x": 0,
+          "y": 0.48,
+          "z": 0
+        }
+      },
+      {
+        "name": "user_0",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0.63
+        }
+      }
+    ],
+    "parts": [
+      "body",
+      "corners",
+      "panel",
+      "knobs",
+      "lamp",
+      "grille",
+      "plate",
+      "handle",
+      "feet"
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 256,
+      "height": 16,
+      "emissive": null,
+      "orm": {
+        "image": "palette_orm"
+      },
+      "swatches": [
+        {
+          "name": "tolexS",
+          "slot": "tolexS",
+          "hex": "#2e2c2d",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "chrome",
+          "slot": "chrome",
+          "hex": "#c3c8cc",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "trim",
+          "slot": "trim",
+          "hex": "#e6d9bc",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "black",
+          "slot": "black",
+          "hex": "#232427",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "jewel",
+          "slot": "jewel",
+          "hex": "#a82a1e",
+          "cell": [
+            4,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "cloth",
+          "slot": "cloth",
+          "hex": "#8f7c5a",
+          "cell": [
+            5,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "cloth2",
+          "slot": "cloth2",
+          "hex": "#6b5d44",
+          "cell": [
+            6,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "metal",
+          "slot": "metal",
+          "hex": "#2e3034",
+          "cell": [
+            7,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "rubber",
+          "slot": "rubber",
+          "hex": "#1a1a1a",
+          "cell": [
+            8,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "schema": "polymolly.unity/3",
+  "name": "pa-speaker_30f49e",
+  "model": "pa-speaker_30f49e.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "PA Speaker",
+  "category": "props",
+  "family": "Music",
+  "kit": "guitar-shop",
+  "kits": [
+    "guitar-shop"
+  ],
+  "tags": [
+    "music",
+    "amplifier",
+    "speaker",
+    "pa"
+  ],
+  "description": "Live sound gear for a band corner: a speaker on a tripod pole, a floor monitor wedge, a subwoofer, a slim column speaker and a small mixing desk on a table stand. Blank grilles and faceplates; settings change the kind and the wear. Part of the Guitar Shop kit.",
+  "recipeVersion": "0.4.0",
+  "params": {
+    "kind": "mixer",
+    "wear": 0.1,
+    "lights": false,
+    "tolex": "#2a2829",
+    "metal": "#2e3034",
+    "trim": "#e6d9bc",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 0,
+  "size_m": {
+    "x": 0.6455,
+    "y": 0.9426,
+    "z": 0.52
+  },
+  "bounds_min": {
+    "x": -0.3227,
+    "y": 0,
+    "z": -0.26
+  },
+  "bounds_max": {
+    "x": 0.3227,
+    "y": 0.9426,
+    "z": 0.26
+  },
+  "pivot": "ground",
+  "tris": 520,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "pa-speaker_30f49e_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "speaker",
+      "center": {
+        "x": 0,
+        "y": 0.4563,
+        "z": 0
+      },
+      "size": {
+        "x": 0.66,
+        "y": 0.97,
+        "z": 0.52
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [
+    {
+      "name": "user_0",
+      "position": {
+        "x": 0,
+        "y": -0.0287,
+        "z": 0.72
+      }
+    }
+  ],
+  "parts": [],
+  "recipe": "pa-speaker",
+  "version": "0.2.1",
+  "hash": "sha256:7db004451a7daa3ee79dcce938317fc826d8690a6cd151485025ee47efdfe0db",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "pa-speaker",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.4.1",
+    "name": "PA Speaker",
+    "params": {
+      "kind": "mixer",
+      "wear": 0.1,
+      "lights": false,
+      "tolex": "#2a2829",
+      "metal": "#2e3034",
+      "trim": "#e6d9bc",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 0,
+    "hash": "sha256:7db004451a7daa3ee79dcce938317fc826d8690a6cd151485025ee47efdfe0db",
+    "tris": 520,
+    "size_m": {
+      "x": 0.6455,
+      "y": 0.9426,
+      "z": 0.52
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.3227,
+        "y": 0,
+        "z": -0.26
+      },
+      "max": {
+        "x": 0.3227,
+        "y": 0.9426,
+        "z": 0.26
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "speaker",
+        "center": {
+          "x": 0,
+          "y": 0.4563,
+          "z": 0
+        },
+        "size": {
+          "x": 0.66,
+          "y": 0.97,
+          "z": 0.52
+        }
+      }
+    ],
+    "sockets": [
+      {
+        "name": "user_0",
+        "position": {
+          "x": 0,
+          "y": -0.0287,
+          "z": 0.72
+        }
+      }
+    ],
+    "parts": [
+      "cabinet",
+      "stand",
+      "controls"
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 256,
+      "height": 16,
+      "emissive": null,
+      "orm": {
+        "image": "palette_orm"
+      },
+      "swatches": [
+        {
+          "name": "tolex",
+          "slot": "tolex",
+          "hex": "#2a2829",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "scuff",
+          "slot": "scuff",
+          "hex": "#322f2f",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "trim",
+          "slot": "trim",
+          "hex": "#e6d9bc",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "metal",
+          "slot": "metal",
+          "hex": "#2e3034",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "black",
+          "slot": "black",
+          "hex": "#232427",
+          "cell": [
+            4,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "chrome",
+          "slot": "chrome",
+          "hex": "#c3c8cc",
+          "cell": [
+            5,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "ledGreen",
+          "slot": "ledGreen",
+          "hex": "#2f5a3c",
+          "cell": [
+            6,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "ledAmber",
+          "slot": "ledAmber",
+          "hex": "#6a4a1a",
+          "cell": [
+            7,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "ledRed",
+          "slot": "ledRed",
+          "hex": "#6a2a24",
+          "cell": [
+            8,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}

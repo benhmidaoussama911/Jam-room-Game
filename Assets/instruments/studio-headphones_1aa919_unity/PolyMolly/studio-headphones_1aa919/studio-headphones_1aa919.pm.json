@@ -1,0 +1,245 @@
+{
+  "schema": "polymolly.unity/3",
+  "name": "studio-headphones_1aa919",
+  "model": "studio-headphones_1aa919.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "Studio Headphones",
+  "category": "props",
+  "family": "Music",
+  "kit": "guitar-shop",
+  "kits": [
+    "guitar-shop"
+  ],
+  "tags": [
+    "music",
+    "headphones",
+    "studio"
+  ],
+  "description": "Big over-ear studio headphones with padded cups and headband, from closed and open-back studio pairs to DJ, wireless, vintage and kids sets. A setting lays them flat or shows them on a stand, a hook or in an open box. Part of the Guitar Shop kit.",
+  "recipeVersion": "0.3.0",
+  "params": {
+    "kind": "closed-back",
+    "display": "none",
+    "wear": 0,
+    "lights": false,
+    "finish": "#b3302b",
+    "cloth": "#8f7c5a",
+    "metal": "#2e3034",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 0,
+  "size_m": {
+    "x": 0.256,
+    "y": 0.1014,
+    "z": 0.2717
+  },
+  "bounds_min": {
+    "x": -0.147,
+    "y": 0,
+    "z": -0.1406
+  },
+  "bounds_max": {
+    "x": 0.109,
+    "y": 0.1014,
+    "z": 0.1311
+  },
+  "pivot": "ground",
+  "tris": 500,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "studio-headphones_1aa919_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "body",
+      "center": {
+        "x": -0.019,
+        "y": 0.0519,
+        "z": -0.0047
+      },
+      "size": {
+        "x": 0.256,
+        "y": 0.0989,
+        "z": 0.2717
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [],
+  "parts": [],
+  "recipe": "studio-headphones",
+  "version": "0.2.1",
+  "hash": "sha256:f8934445de20bf7a5fbe38b225fb9219da2456a13a5e6de9426d66d764826325",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "studio-headphones",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.4.1",
+    "name": "Studio Headphones",
+    "params": {
+      "kind": "closed-back",
+      "display": "none",
+      "wear": 0,
+      "lights": false,
+      "finish": "#b3302b",
+      "cloth": "#8f7c5a",
+      "metal": "#2e3034",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 0,
+    "hash": "sha256:f8934445de20bf7a5fbe38b225fb9219da2456a13a5e6de9426d66d764826325",
+    "tris": 500,
+    "size_m": {
+      "x": 0.256,
+      "y": 0.1014,
+      "z": 0.2717
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.147,
+        "y": 0,
+        "z": -0.1406
+      },
+      "max": {
+        "x": 0.109,
+        "y": 0.1014,
+        "z": 0.1311
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "body",
+        "center": {
+          "x": -0.019,
+          "y": 0.0519,
+          "z": -0.0047
+        },
+        "size": {
+          "x": 0.256,
+          "y": 0.0989,
+          "z": 0.2717
+        }
+      }
+    ],
+    "sockets": [],
+    "parts": [
+      "pads",
+      "shells",
+      "led",
+      "yokes",
+      "band",
+      "cushion",
+      "cable",
+      "plug"
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 128,
+      "height": 16,
+      "emissive": null,
+      "orm": {
+        "image": "palette_orm"
+      },
+      "swatches": [
+        {
+          "name": "pad",
+          "slot": "pad",
+          "hex": "#8f7c5a",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "shell",
+          "slot": "shell",
+          "hex": "#b3302b",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "led",
+          "slot": "led",
+          "hex": "#2f3a44",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "steel",
+          "slot": "steel",
+          "hex": "#2e3034",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "rubber",
+          "slot": "rubber",
+          "hex": "#2a2a2a",
+          "cell": [
+            4,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "chrome",
+          "slot": "chrome",
+          "hex": "#c3c8cc",
+          "cell": [
+            5,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}

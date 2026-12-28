@@ -1,0 +1,607 @@
+{
+  "schema": "polymolly.unity/3",
+  "name": "bass-guitar_8207b3",
+  "model": "bass-guitar_8207b3.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "Bass Guitar",
+  "category": "props",
+  "family": "Music",
+  "kit": "guitar-shop",
+  "kits": [
+    "guitar-shop"
+  ],
+  "tags": [
+    "music",
+    "instrument",
+    "bass",
+    "guitar"
+  ],
+  "description": "An electric or acoustic bass guitar with a long neck, big tuners and heavy strings. Kinds run from split-coil to headless, semi-hollow and acoustic; settings change the finish, pickguard and hardware, and stand, hang or rack it. Part of the Guitar Shop kit.",
+  "recipeVersion": "0.4.0",
+  "params": {
+    "kind": "split-coil-4",
+    "finishStyle": "solid",
+    "guard": "auto",
+    "hardware": "chrome",
+    "board": "rosewood",
+    "leftHanded": false,
+    "display": "stand",
+    "wear": 0,
+    "finish": "#b3302b",
+    "wood": "#b07a45",
+    "trim": "#e6d9bc",
+    "metal": "#2e3034",
+    "cloth": "#8f7c5a",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 0,
+  "size_m": {
+    "x": 0.405,
+    "y": 1.2748,
+    "z": 0.555
+  },
+  "bounds_min": {
+    "x": -0.2025,
+    "y": 0,
+    "z": -0.4225
+  },
+  "bounds_max": {
+    "x": 0.2025,
+    "y": 1.2748,
+    "z": 0.1325
+  },
+  "pivot": "ground",
+  "tris": 1180,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "bass-guitar_8207b3_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "body",
+      "center": {
+        "x": 0,
+        "y": 0.3497,
+        "z": -0.0258
+      },
+      "size": {
+        "x": 0.34,
+        "y": 0.4592,
+        "z": 0.1397
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    },
+    {
+      "type": "box",
+      "name": "neck",
+      "center": {
+        "x": 0,
+        "y": 0.9263,
+        "z": -0.1264
+      },
+      "size": {
+        "x": 0.13,
+        "y": 0.6944,
+        "z": 0.1877
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    },
+    {
+      "type": "box",
+      "name": "stand",
+      "center": {
+        "x": 0,
+        "y": 0.37,
+        "z": -0.14
+      },
+      "size": {
+        "x": 0.42,
+        "y": 0.74,
+        "z": 0.56
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [
+    {
+      "name": "nut",
+      "position": {
+        "x": 0,
+        "y": 1.0821,
+        "z": -0.1391
+      }
+    },
+    {
+      "name": "saddle",
+      "position": {
+        "x": 0,
+        "y": 0.237,
+        "z": 0.0406
+      }
+    },
+    {
+      "name": "strap_top",
+      "position": {
+        "x": -0.0816,
+        "y": 0.5746,
+        "z": -0.0736
+      }
+    },
+    {
+      "name": "jack",
+      "position": {
+        "x": 0.1455,
+        "y": 0.1633,
+        "z": 0.0138
+      }
+    }
+  ],
+  "parts": [],
+  "recipe": "bass-guitar",
+  "version": "0.2.1",
+  "hash": "sha256:cc4a94cdf79c4574b48bd098e9d2a0995c0e78e655c52d47ee254942bf9a3319",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "bass-guitar",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.4.1",
+    "name": "Bass Guitar",
+    "params": {
+      "kind": "split-coil-4",
+      "finishStyle": "solid",
+      "guard": "auto",
+      "hardware": "chrome",
+      "board": "rosewood",
+      "leftHanded": false,
+      "display": "stand",
+      "wear": 0,
+      "finish": "#b3302b",
+      "wood": "#b07a45",
+      "trim": "#e6d9bc",
+      "metal": "#2e3034",
+      "cloth": "#8f7c5a",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 0,
+    "hash": "sha256:cc4a94cdf79c4574b48bd098e9d2a0995c0e78e655c52d47ee254942bf9a3319",
+    "tris": 1180,
+    "size_m": {
+      "x": 0.405,
+      "y": 1.2748,
+      "z": 0.555
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.2025,
+        "y": 0,
+        "z": -0.4225
+      },
+      "max": {
+        "x": 0.2025,
+        "y": 1.2748,
+        "z": 0.1325
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "body",
+        "center": {
+          "x": 0,
+          "y": 0.3497,
+          "z": -0.0258
+        },
+        "size": {
+          "x": 0.34,
+          "y": 0.4592,
+          "z": 0.1397
+        }
+      },
+      {
+        "type": "box",
+        "name": "neck",
+        "center": {
+          "x": 0,
+          "y": 0.9263,
+          "z": -0.1264
+        },
+        "size": {
+          "x": 0.13,
+          "y": 0.6944,
+          "z": 0.1877
+        }
+      },
+      {
+        "type": "box",
+        "name": "stand",
+        "center": {
+          "x": 0,
+          "y": 0.37,
+          "z": -0.14
+        },
+        "size": {
+          "x": 0.42,
+          "y": 0.74,
+          "z": 0.56
+        }
+      }
+    ],
+    "sockets": [
+      {
+        "name": "nut",
+        "position": {
+          "x": 0,
+          "y": 1.0821,
+          "z": -0.1391
+        }
+      },
+      {
+        "name": "saddle",
+        "position": {
+          "x": 0,
+          "y": 0.237,
+          "z": 0.0406
+        }
+      },
+      {
+        "name": "strap_top",
+        "position": {
+          "x": -0.0816,
+          "y": 0.5746,
+          "z": -0.0736
+        }
+      },
+      {
+        "name": "jack",
+        "position": {
+          "x": 0.1455,
+          "y": 0.1633,
+          "z": 0.0138
+        }
+      }
+    ],
+    "parts": [
+      "body",
+      "guard",
+      "neck",
+      "head",
+      "hardware",
+      "strings",
+      "pickups",
+      "stand"
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 512,
+      "height": 16,
+      "emissive": null,
+      "orm": {
+        "image": "palette_orm"
+      },
+      "swatches": [
+        {
+          "name": "sB",
+          "slot": "sB",
+          "hex": "#ad2e29",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "tA",
+          "slot": "tA",
+          "hex": "#a82d28",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "sA",
+          "slot": "sA",
+          "hex": "#a62d28",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "tB",
+          "slot": "tB",
+          "hex": "#ae2f2a",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "side",
+          "slot": "side",
+          "hex": "#b3302b",
+          "cell": [
+            4,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "top",
+          "slot": "top",
+          "hex": "#b3302b",
+          "cell": [
+            5,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "tC",
+          "slot": "tC",
+          "hex": "#b63732",
+          "cell": [
+            6,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "sC",
+          "slot": "sC",
+          "hex": "#b53631",
+          "cell": [
+            7,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "guard",
+          "slot": "guard",
+          "hex": "#d4c8ad",
+          "cell": [
+            8,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "neckWood",
+          "slot": "neckWood",
+          "hex": "#b07a45",
+          "cell": [
+            9,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "nwA",
+          "slot": "nwA",
+          "hex": "#a77442",
+          "cell": [
+            10,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "board",
+          "slot": "board",
+          "hex": "#4a2c1e",
+          "cell": [
+            11,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "trim",
+          "slot": "trim",
+          "hex": "#e6d9bc",
+          "cell": [
+            12,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "marker",
+          "slot": "marker",
+          "hex": "#e7e1d2",
+          "cell": [
+            13,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "nwB",
+          "slot": "nwB",
+          "hex": "#b4804d",
+          "cell": [
+            14,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "hw",
+          "slot": "hw",
+          "hex": "#c3c8cc",
+          "cell": [
+            15,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "hwB",
+          "slot": "hwB",
+          "hex": "#c6cbcf",
+          "cell": [
+            16,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "hwA",
+          "slot": "hwA",
+          "hex": "#b5babe",
+          "cell": [
+            17,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "string",
+          "slot": "string",
+          "hex": "#d4cfc2",
+          "cell": [
+            18,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "pickup",
+          "slot": "pickup",
+          "hex": "#1e1e20",
+          "cell": [
+            19,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "metal",
+          "slot": "metal",
+          "hex": "#2e3034",
+          "cell": [
+            20,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "mA",
+          "slot": "mA",
+          "hex": "#35383c",
+          "cell": [
+            21,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "foam",
+          "slot": "foam",
+          "hex": "#8f7c5a",
+          "cell": [
+            22,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "mB",
+          "slot": "mB",
+          "hex": "#3d3f44",
+          "cell": [
+            23,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "rubber",
+          "slot": "rubber",
+          "hex": "#2a2a2a",
+          "cell": [
+            24,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}

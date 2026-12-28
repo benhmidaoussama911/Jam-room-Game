@@ -1,0 +1,251 @@
+{
+  "schema": "polymolly.unity/3",
+  "name": "pa-speaker_640608",
+  "model": "pa-speaker_640608.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "PA Speaker",
+  "category": "props",
+  "family": "Music",
+  "kit": "guitar-shop",
+  "kits": [
+    "guitar-shop"
+  ],
+  "tags": [
+    "music",
+    "amplifier",
+    "speaker",
+    "pa"
+  ],
+  "description": "Live sound gear for a band corner: a speaker on a tripod pole, a floor monitor wedge, a subwoofer, a slim column speaker and a small mixing desk on a table stand. Blank grilles and faceplates; settings change the kind and the wear. Part of the Guitar Shop kit.",
+  "recipeVersion": "0.4.0",
+  "params": {
+    "kind": "pole-speaker",
+    "wear": 0.1,
+    "lights": false,
+    "tolex": "#2a2829",
+    "metal": "#2e3034",
+    "trim": "#e6d9bc",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 0,
+  "size_m": {
+    "x": 0.9616,
+    "y": 1.92,
+    "z": 0.8328
+  },
+  "bounds_min": {
+    "x": -0.4808,
+    "y": 0,
+    "z": -0.2978
+  },
+  "bounds_max": {
+    "x": 0.4808,
+    "y": 1.92,
+    "z": 0.535
+  },
+  "pivot": "ground",
+  "tris": 274,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "pa-speaker_640608_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "speaker",
+      "center": {
+        "x": 0,
+        "y": 0.96,
+        "z": 0.125
+      },
+      "size": {
+        "x": 1,
+        "y": 1.92,
+        "z": 1
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [],
+  "parts": [],
+  "recipe": "pa-speaker",
+  "version": "0.2.1",
+  "hash": "sha256:fdf601fdbe80f4a4d83b1ddd0917daa8e7dbdf179fd3d1c1db1a287a85d4bb51",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "pa-speaker",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.4.1",
+    "name": "PA Speaker",
+    "params": {
+      "kind": "pole-speaker",
+      "wear": 0.1,
+      "lights": false,
+      "tolex": "#2a2829",
+      "metal": "#2e3034",
+      "trim": "#e6d9bc",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 0,
+    "hash": "sha256:fdf601fdbe80f4a4d83b1ddd0917daa8e7dbdf179fd3d1c1db1a287a85d4bb51",
+    "tris": 274,
+    "size_m": {
+      "x": 0.9616,
+      "y": 1.92,
+      "z": 0.8328
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.4808,
+        "y": 0,
+        "z": -0.2978
+      },
+      "max": {
+        "x": 0.4808,
+        "y": 1.92,
+        "z": 0.535
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "speaker",
+        "center": {
+          "x": 0,
+          "y": 0.96,
+          "z": 0.125
+        },
+        "size": {
+          "x": 1,
+          "y": 1.92,
+          "z": 1
+        }
+      }
+    ],
+    "sockets": [],
+    "parts": [
+      "cabinet",
+      "grille",
+      "stand",
+      "details"
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 128,
+      "height": 16,
+      "emissive": null,
+      "orm": {
+        "image": "palette_orm"
+      },
+      "swatches": [
+        {
+          "name": "tolex",
+          "slot": "tolex",
+          "hex": "#2a2829",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "scuff",
+          "slot": "scuff",
+          "hex": "#322f2f",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "metal",
+          "slot": "metal",
+          "hex": "#2e3034",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "cone",
+          "slot": "cone",
+          "hex": "#2b2b2d",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "chrome",
+          "slot": "chrome",
+          "hex": "#c3c8cc",
+          "cell": [
+            4,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "trim",
+          "slot": "trim",
+          "hex": "#e6d9bc",
+          "cell": [
+            5,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "led",
+          "slot": "led",
+          "hex": "#2f5a3c",
+          "cell": [
+            6,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}

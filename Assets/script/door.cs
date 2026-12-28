@@ -5,6 +5,8 @@ using UnityEngine.SceneManagement;
 public class DoorInteraction : MonoBehaviour
 {
     bool playerNear;
+    public string sceneToLoad = "MusicStudio";
+    public string message = "Press E to enter";
 
     // The player walks into the zone
     void OnTriggerEnter(Collider other)
@@ -22,13 +24,12 @@ public class DoorInteraction : MonoBehaviour
     void Update()
     {
         if (playerNear && Keyboard.current.eKey.wasPressedThisFrame)
-            SceneManager.LoadScene("MusicStudio");
+            SceneManager.LoadScene(sceneToLoad);
     }
 
     // Shows the message on screen
     void OnGUI()
     {
         if (playerNear)
-            GUI.Box(new Rect(Screen.width / 2 - 100, Screen.height - 80, 200, 30), "Press E to enter");
-    }
+            GUI.Box(new Rect(Screen.width / 2 - 100, Screen.height - 80, 200, 30), message);    }
 }

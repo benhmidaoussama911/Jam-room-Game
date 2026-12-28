@@ -1107,6 +1107,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 541a389a1ded7ee48b8f39f1dbe316d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorInteraction
+  sceneToLoad: musicstudio
+  message: Press E to enter
 --- !u!1001 &1943901572
 PrefabInstance:
   m_ObjectHideFlags: 0

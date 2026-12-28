@@ -1,0 +1,416 @@
+{
+  "schema": "polymolly.unity/3",
+  "name": "stage-keyboard_6bb8e4",
+  "model": "stage-keyboard_6bb8e4.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "Stage Keyboard",
+  "category": "props",
+  "family": "Music",
+  "kit": "guitar-shop",
+  "kits": [
+    "guitar-shop"
+  ],
+  "tags": [
+    "music",
+    "keyboard",
+    "piano",
+    "synth",
+    "stage"
+  ],
+  "description": "A keyboard on its stand: stage piano, portable keyboard, synth, two-tier rig or digital piano cabinet. Blank keys, a blank screen and control strips; settings change the instrument, its stand and the key cover. Part of the Guitar Shop kit.",
+  "recipeVersion": "0.4.0",
+  "params": {
+    "kind": "stage-piano",
+    "stand": "auto",
+    "cover": false,
+    "wear": 0.1,
+    "seed": 7,
+    "lights": false,
+    "finish": "#b3302b",
+    "metal": "#2e3034",
+    "trim": "#e6d9bc",
+    "wood": "#b07a45",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 7,
+  "size_m": {
+    "x": 1.342,
+    "y": 0.923,
+    "z": 0.42
+  },
+  "bounds_min": {
+    "x": -0.671,
+    "y": 0,
+    "z": -0.21
+  },
+  "bounds_max": {
+    "x": 0.671,
+    "y": 0.923,
+    "z": 0.21
+  },
+  "pivot": "ground",
+  "tris": 1052,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "stage-keyboard_6bb8e4_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "keyboard",
+      "center": {
+        "x": 0,
+        "y": 0.48,
+        "z": 0
+      },
+      "size": {
+        "x": 1.342,
+        "y": 0.96,
+        "z": 0.45
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [
+    {
+      "name": "platform_center",
+      "position": {
+        "x": 0,
+        "y": 0.901,
+        "z": -0.12
+      }
+    },
+    {
+      "name": "user_0",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.625
+      }
+    }
+  ],
+  "parts": [],
+  "recipe": "stage-keyboard",
+  "version": "0.2.1",
+  "hash": "sha256:6bb8e450def2465487d8713214c311ac55060c1250932ba444cdaeab2b7da985",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "stage-keyboard",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.4.1",
+    "name": "Stage Keyboard",
+    "params": {
+      "kind": "stage-piano",
+      "stand": "auto",
+      "cover": false,
+      "wear": 0.1,
+      "seed": 7,
+      "lights": false,
+      "finish": "#b3302b",
+      "metal": "#2e3034",
+      "trim": "#e6d9bc",
+      "wood": "#b07a45",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 7,
+    "hash": "sha256:6bb8e450def2465487d8713214c311ac55060c1250932ba444cdaeab2b7da985",
+    "tris": 1052,
+    "size_m": {
+      "x": 1.342,
+      "y": 0.923,
+      "z": 0.42
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.671,
+        "y": 0,
+        "z": -0.21
+      },
+      "max": {
+        "x": 0.671,
+        "y": 0.923,
+        "z": 0.21
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "keyboard",
+        "center": {
+          "x": 0,
+          "y": 0.48,
+          "z": 0
+        },
+        "size": {
+          "x": 1.342,
+          "y": 0.96,
+          "z": 0.45
+        }
+      }
+    ],
+    "sockets": [
+      {
+        "name": "platform_center",
+        "position": {
+          "x": 0,
+          "y": 0.901,
+          "z": -0.12
+        }
+      },
+      {
+        "name": "user_0",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0.625
+        }
+      }
+    ],
+    "parts": [
+      "body",
+      "cheeks",
+      "keys",
+      "panel",
+      "stand"
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 512,
+      "height": 16,
+      "emissive": null,
+      "orm": {
+        "image": "palette_orm"
+      },
+      "swatches": [
+        {
+          "name": "shellC",
+          "slot": "shellC",
+          "hex": "#1b1c1e",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "shellB",
+          "slot": "shellB",
+          "hex": "#2e2f32",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "shell",
+          "slot": "shell",
+          "hex": "#232427",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "finish",
+          "slot": "finish",
+          "hex": "#b3302b",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "wood",
+          "slot": "wood",
+          "hex": "#ae7945",
+          "cell": [
+            4,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "keyW",
+          "slot": "keyW",
+          "hex": "#eae4d6",
+          "cell": [
+            5,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "keyW2",
+          "slot": "keyW2",
+          "hex": "#dfdacc",
+          "cell": [
+            6,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "keyW3",
+          "slot": "keyW3",
+          "hex": "#e5dfd2",
+          "cell": [
+            7,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "keyB",
+          "slot": "keyB",
+          "hex": "#1f1f22",
+          "cell": [
+            8,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "keyG",
+          "slot": "keyG",
+          "hex": "#6a6762",
+          "cell": [
+            9,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "screen",
+          "slot": "screen",
+          "hex": "#24303a",
+          "cell": [
+            10,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "led",
+          "slot": "led",
+          "hex": "#2f5a3c",
+          "cell": [
+            11,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "panelT",
+          "slot": "panelT",
+          "hex": "#e3d7ba",
+          "cell": [
+            12,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "knob",
+          "slot": "knob",
+          "hex": "#c3c8cc",
+          "cell": [
+            13,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "standC",
+          "slot": "standC",
+          "hex": "#6a6b6c",
+          "cell": [
+            14,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "stand",
+          "slot": "stand",
+          "hex": "#454647",
+          "cell": [
+            15,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "standB",
+          "slot": "standB",
+          "hex": "#363737",
+          "cell": [
+            16,
+            0
+          ],
+          "roughness": 0.6,
+          "metalness": 0.3
+        },
+        {
+          "name": "rubber",
+          "slot": "rubber",
+          "hex": "#2a2a2a",
+          "cell": [
+            17,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}

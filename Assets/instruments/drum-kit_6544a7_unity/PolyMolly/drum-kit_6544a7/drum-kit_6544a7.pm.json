@@ -1,0 +1,255 @@
+{
+  "schema": "polymolly.unity/3",
+  "name": "drum-kit_6544a7",
+  "model": "drum-kit_6544a7.fbx",
+  "format": "fbx",
+  "units": "m",
+  "up": "+Y",
+  "front": "+Z",
+  "note": "positions are glTF space (right-handed, +Y up, +Z front); the postprocessor converts to Unity (x → -x)",
+  "displayName": "Drum Kit",
+  "category": "props",
+  "family": "Music",
+  "kit": "guitar-shop",
+  "kits": [
+    "guitar-shop"
+  ],
+  "tags": [
+    "music",
+    "drums",
+    "percussion",
+    "cymbal"
+  ],
+  "description": "A drum set or hand drum for the shop's drum corner. Kits have coated heads, cymbals on boom stands, pedals and a throne on a drum rug; settings pick a rock, jazz or electronic kit, a cajon, djembes or bongos and the wrap. Part of the Guitar Shop kit.",
+  "recipeVersion": "0.3.0",
+  "params": {
+    "kind": "cajon",
+    "throne": true,
+    "cymbals": 2,
+    "wrap": "finish",
+    "wear": 0.1,
+    "lights": false,
+    "finish": "#b3302b",
+    "wood": "#b07a45",
+    "metal": "#2e3034",
+    "cloth": "#8f7c5a",
+    "collider": "auto",
+    "pivot": "base",
+    "lod": 0,
+    "budget": "desktop"
+  },
+  "seed": 0,
+  "size_m": {
+    "x": 0.3,
+    "y": 0.48,
+    "z": 0.308
+  },
+  "bounds_min": {
+    "x": -0.15,
+    "y": 0,
+    "z": -0.153
+  },
+  "bounds_max": {
+    "x": 0.15,
+    "y": 0.48,
+    "z": 0.155
+  },
+  "pivot": "ground",
+  "tris": 120,
+  "material": {
+    "name": "pm_palette",
+    "baseMap": "drum-kit_6544a7_palette.png",
+    "emissionMap": "",
+    "metallicRoughnessMap": "",
+    "roughness": 0.85,
+    "metallic": 0,
+    "emissionStrength": 0
+  },
+  "colliders": [
+    {
+      "type": "box",
+      "name": "kit",
+      "center": {
+        "x": 0,
+        "y": 0.24,
+        "z": 0
+      },
+      "size": {
+        "x": 0.3,
+        "y": 0.48,
+        "z": 0.31
+      },
+      "radius": 0,
+      "height": 0,
+      "axis": "y",
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      }
+    }
+  ],
+  "sockets": [
+    {
+      "name": "seat_0",
+      "position": {
+        "x": 0,
+        "y": 0.48,
+        "z": 0
+      }
+    },
+    {
+      "name": "user_0",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0.32
+      }
+    }
+  ],
+  "parts": [],
+  "recipe": "drum-kit",
+  "version": "0.2.1",
+  "hash": "sha256:d100bc948fed1ba676673c6d1e03a00bdb25bbcf868a8f28eb63cb2c92ef6e63",
+  "receipt": {
+    "schema": "polymolly.receipt/1",
+    "recipe": "drum-kit",
+    "version": "0.2.1",
+    "exporter": "polymolly-export@0.4.1",
+    "name": "Drum Kit",
+    "params": {
+      "kind": "cajon",
+      "throne": true,
+      "cymbals": 2,
+      "wrap": "finish",
+      "wear": 0.1,
+      "lights": false,
+      "finish": "#b3302b",
+      "wood": "#b07a45",
+      "metal": "#2e3034",
+      "cloth": "#8f7c5a",
+      "collider": "auto",
+      "pivot": "base",
+      "lod": 0,
+      "budget": "desktop"
+    },
+    "seed": 0,
+    "hash": "sha256:d100bc948fed1ba676673c6d1e03a00bdb25bbcf868a8f28eb63cb2c92ef6e63",
+    "tris": 120,
+    "size_m": {
+      "x": 0.3,
+      "y": 0.48,
+      "z": 0.308
+    },
+    "bounds_m": {
+      "min": {
+        "x": -0.15,
+        "y": 0,
+        "z": -0.153
+      },
+      "max": {
+        "x": 0.15,
+        "y": 0.48,
+        "z": 0.155
+      }
+    },
+    "units": "m",
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "base",
+    "colliders": [
+      {
+        "type": "box",
+        "name": "kit",
+        "center": {
+          "x": 0,
+          "y": 0.24,
+          "z": 0
+        },
+        "size": {
+          "x": 0.3,
+          "y": 0.48,
+          "z": 0.31
+        }
+      }
+    ],
+    "sockets": [
+      {
+        "name": "seat_0",
+        "position": {
+          "x": 0,
+          "y": 0.48,
+          "z": 0
+        }
+      },
+      {
+        "name": "user_0",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0.32
+        }
+      }
+    ],
+    "parts": [
+      "drums"
+    ],
+    "palette": {
+      "image": "palette",
+      "cell_px": 16,
+      "width": 64,
+      "height": 16,
+      "emissive": null,
+      "orm": null,
+      "swatches": [
+        {
+          "name": "timber",
+          "slot": "timber",
+          "hex": "#ae7945",
+          "cell": [
+            0,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "tapa",
+          "slot": "tapa",
+          "hex": "#bf966d",
+          "cell": [
+            1,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "shade",
+          "slot": "shade",
+          "hex": "#2e3236",
+          "cell": [
+            2,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        },
+        {
+          "name": "rubber",
+          "slot": "rubber",
+          "hex": "#2a2a2a",
+          "cell": [
+            3,
+            0
+          ],
+          "roughness": 0.85,
+          "metalness": 0
+        }
+      ]
+    },
+    "license": "Poly Molly Free License (https://polymolly.dev/license)",
+    "via": "site"
+  }
+}
